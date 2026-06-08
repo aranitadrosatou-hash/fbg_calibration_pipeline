@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Claude
+.claude/
+.codex/
+
+# Data files
+*.csv
+*.xlsx
+*.txt
+data/
+output/
+results/
+
+# Environment
+.env
+.venv/
+venv/
